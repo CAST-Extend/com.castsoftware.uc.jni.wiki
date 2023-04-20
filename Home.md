@@ -7,12 +7,11 @@ The extension is published under GNU LGPL v3 open source license
 - [In what situation should you install this extension?](#situation)
    - [Use Cases](#usecases)
 - [CAST AIP versions compatibility](#aipcompatibility)
-- [CA Ideal and CA Datacom versions compatibility](#caidealcompatibility)
+- [Java versions compatibility](#javacompatibility)
 - [Supported DBMS servers](#supporteddbms)
 - [Configuration instructions](#configuration)
 - [Operation instructions](#Operation)
    - [Source preparation and analysis configuration instructions](#preparation)
-   - [Source Preprocessing](#preprocessing)
    - [Analysis processing](#analysis)
    - [Checks to be performed upon analysis](#checks)
 - [What results can you expect?](#expect)
@@ -38,7 +37,7 @@ When your Java application uses JNI to call C functions.
 This extension is compatible with all AIP versions from 8.3.3 to 8.3.50, and will be also in future versions.
 It relies on Extension SDK.
 
-<a name="caidealcompatibility"></a>
+<a name="javacompatibility"></a>
 # Java versions compatibility
 
 This extension is compatible with all versions of JDK supported by JEE Analyzer.
