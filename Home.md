@@ -87,8 +87,8 @@ none
 ## List of links created by the extension   
 | link type       | Caller type      | Callee type     | Detection pattern (as of v1.0.0)                                | 
 | ----------------|:-----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | C function or C++ method    | Java method     |                                                   |
-
+| callLink        | C function or C++ method    | Java method                  |                                         |
+| callLink        | Java method                 | C function or C++ method     |                                         |
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
